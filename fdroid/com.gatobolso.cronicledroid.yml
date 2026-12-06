@@ -1,0 +1,30 @@
+Categories:
+  - System
+  - Internet
+License: MIT
+AuthorName: gatobolso
+WebSite: https://github.com/gatobolso/CronicleDroid
+SourceCode: https://github.com/gatobolso/CronicleDroid
+IssueTracker: https://github.com/gatobolso/CronicleDroid/issues
+Changelog: https://github.com/gatobolso/CronicleDroid/releases
+
+AutoName: CronicleDroid
+
+RepoType: git
+Repo: https://github.com/gatobolso/CronicleDroid.git
+
+Builds:
+  - versionName: '1.0'
+    versionCode: 2
+    commit: v1.0
+    subdir: app
+    gradle:
+      - yes
+    prebuild:
+      # Avoid Gradle daemon toolchain download via foojay during offline F-Droid builds
+      - rm -f ../gradle/gradle-daemon-jvm.properties
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: Tags
+CurrentVersion: '1.0'
+CurrentVersionCode: 2

@@ -1,0 +1,1 @@
+Native Android client for Cronicle & Cronicle-Edge job scheduler

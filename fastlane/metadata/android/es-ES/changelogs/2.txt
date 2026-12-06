@@ -1,0 +1,5 @@
+- Paridad completa con Cronicle web: Home, Schedule, Completed, Editor de eventos, Job Details, My Account y Admin (8 pestañas)
+- Actualizaciones en tiempo real por Socket.IO y logs en vivo con colores ANSI
+- Guardar y cargar backups JSON desde archivos o portapapeles
+- Actualizar deslizando hacia abajo (pull-to-refresh) y plegado persistente en Schedule
+- Icono adaptativo Cronicle y navegación con historial al pulsar atrás

@@ -1,0 +1,5 @@
+- Full Home, Schedule, Completed, Event Editor, Job Details, My Account, and 8-tab Admin parity
+- Real-time Socket.IO status updates and live ANSI job log viewer
+- Backup & Restore JSON export/import via clipboard or file picker
+- Pull-to-refresh across all screens and persistent schedule group collapse state
+- Adaptive light/dark/monochrome Cronicle launcher icon and system back navigation history

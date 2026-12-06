@@ -1,0 +1,20 @@
+CronicleDroid es un cliente Android nativo en Jetpack Compose y Material 3 para servidores autoalojados de Cronicle y Cronicle-Edge.
+
+Funciones principales:
+- Pantalla Home con trabajos activos, próximas ejecuciones e interruptor global del planificador
+- Actualizaciones en tiempo real con Socket.IO y visor de logs en vivo con soporte ANSI
+- Pantalla Schedule con búsqueda, agrupación por categoría/plugin/destino, grupos plegables persistentes, gráfico de dependencias y Backup/Restore en JSON (portapapeles o archivo)
+- Editor completo de eventos (horarios, intervalos, repeticiones, límites, encadenamiento, notificaciones y parámetros de plugin)
+- Historial de ejecuciones completadas y consulta de errores con vista detallada de cada job
+- Gestión de My Account (perfil, contraseña o conexión mediante API Key)
+- Panel Admin completo: Activity Log, Configs, Secrets, API Keys, Categories, Plugins, Servers/Groups y Users
+- Control de permisos por rol (RBAC) equivalente a la web de Cronicle
+- Tema claro, oscuro o del sistema, actualizar deslizando hacia abajo (pull-to-refresh) e historial de navegación con el botón atrás
+
+Requisitos:
+- Un servidor Cronicle o Cronicle-Edge propio accesible por HTTP o HTTPS
+- Credenciales de usuario o una API Key válida
+
+Nota de privacidad:
+- La aplicación solo se conecta al servidor Cronicle que configures.
+- Al iniciar sesión con usuario, el avatar puede cargarse desde Gravatar mediante el hash MD5 del correo de la cuenta, igual que en la interfaz web de Cronicle.
