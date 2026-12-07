@@ -16,7 +16,7 @@ Repo: https://github.com/gatobolso/CronicleDroid.git
 Builds:
   - versionName: '1.0'
     versionCode: 2
-    commit: 97ee1aef8aa04228e84728767d4fc07e23584955
+    commit: 18ad317006fb306fd13d69c7ec0fb0276c10fd0e
     subdir: app
     gradle:
       - yes
